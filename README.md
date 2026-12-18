@@ -1,4 +1,4 @@
-# 🔴 SEMTEX Motion Studio — v1.0.0
+# 🔴 SEMTEX Motion Studio — v1.0.2
 
 ## 🚀 Official Release
 The first official release of SEMTEX Motion Studio is here!
